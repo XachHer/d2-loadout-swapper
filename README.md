@@ -10,7 +10,7 @@ A Python tool that lets you swap Destiny 2 loadouts with a single hotkey.
 - Built-in calibrate and test buttons
 
 ## Setup
-1. Install Python, then run `pip install -r requirements.txt`
+1. Install Python, then run pip install pynput
 2. Run `d2_loadout_swapper.pyw`
 3. Set your resolution, then calibrate each loadout you want to use
 4. Add your hotkeys and hit **Start**
