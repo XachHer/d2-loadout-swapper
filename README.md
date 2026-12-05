@@ -16,7 +16,4 @@ A Python tool that lets you swap Destiny 2 loadouts with a single hotkey.
 4. Add your hotkeys and hit **Start**
 
 ## How it works
-Opens the inventory (F1), opens loadouts (Left), clicks the loadout you picked, then closes the menu.
-
-## Note
-Bungie doesn't officially allow macros, so use at your own risk.
+Opens the inventory, opens loadouts, clicks the loadout you picked, then closes the menu.
